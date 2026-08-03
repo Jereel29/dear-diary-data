@@ -1,0 +1,6 @@
+streamlit
+passlib[bcrypt]
+bcrypt
+pandas
+pytest
+pytest-mock
