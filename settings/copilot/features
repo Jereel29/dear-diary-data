@@ -1,0 +1,34 @@
+# Features
+
+## Reliability
+- Transaction support
+- Record locking
+- Automatic migrations
+- Backup system
+- Corruption recovery
+
+## UX
+- Dark mode
+- Search suggestions
+- Mood heatmap
+- Dashboard homepage
+- Pagination
+- Profile settings
+- Notification center
+
+## Analytics
+- Trend forecasting
+- Mood distribution charts
+- Tag analytics
+- Sentiment analysis
+- Yearly reports
+- Export PDF reports
+
+## Code Quality
+- Type hints everywhere
+- Docstrings
+- Unit tests
+- Integration tests
+- Logging
+- Black formatting
+- Ruff linting
